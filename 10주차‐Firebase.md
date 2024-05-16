@@ -18,5 +18,15 @@
 
 <img width="895" alt="스크린샷 2024-05-16 185947" src="https://github.com/hyowon04/smart-device-/assets/127283756/f8f6ce71-6c39-41b7-a65d-4141b15348e4">
 
+<img width="923" alt="스크린샷 2024-05-16 190000" src="https://github.com/hyowon04/smart-device-/assets/127283756/1cd4206b-67b3-457a-8363-a50b857368c6">
 
+# 빛 감지 센서값 읽기
+
+### 준비물
+
+<img width="737" alt="스크린샷 2024-05-16 193040" src="https://github.com/hyowon04/smart-device-/assets/127283756/d6b20ef7-446d-4de4-9ca9-1297bdfc7cf7">
+
+### 회로연결
+
+<img width="665" alt="스크린샷 2024-05-16 193053" src="https://github.com/hyowon04/smart-device-/assets/127283756/1c4ca8f3-5f18-49a7-9ba3-5973a5b6c345">
 
