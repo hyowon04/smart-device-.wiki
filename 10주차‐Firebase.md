@@ -30,3 +30,12 @@
 
 <img width="665" alt="스크린샷 2024-05-16 193053" src="https://github.com/hyowon04/smart-device-/assets/127283756/1c4ca8f3-5f18-49a7-9ba3-5973a5b6c345">
 
+### 코드
+
+<img width="732" alt="스크린샷 2024-05-16 193745" src="https://github.com/hyowon04/smart-device-/assets/127283756/13e67af9-4ba2-480e-b105-c713199ec46c">
+
+### 실행결과
+
+https://github.com/hyowon04/smart-device-/assets/127283756/51cf6e82-7afd-494c-8e33-f78b2e501ff7
+
+
