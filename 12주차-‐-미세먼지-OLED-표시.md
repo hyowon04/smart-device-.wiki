@@ -51,3 +51,28 @@
 
 <img width="896" alt="스크린샷 2024-05-29 142026" src="https://github.com/hyowon04/smart-device-/assets/127283756/22f896d7-3ae5-4d03-a765-62317d8b394c">
 
+## 회료연결 
+
+<img width="493" alt="스크린샷 2024-05-29 142642" src="https://github.com/hyowon04/smart-device-/assets/127283756/eb063252-bf8d-4e4f-877b-007df3390f3e">
+
+## 프로젝트 코드 1
+
+<img width="666" alt="스크린샷 2024-05-29 142813" src="https://github.com/hyowon04/smart-device-/assets/127283756/24527690-2cba-490f-abaa-ab1fa4fe716e">
+<img width="425" alt="스크린샷 2024-05-29 142827" src="https://github.com/hyowon04/smart-device-/assets/127283756/07e6c683-c46b-4c14-9d57-56c33fa4b2cd">
+
+## 실행결과(1):
+
+
+
+## 프로젝트 코드 2
+
+<img width="767" alt="스크린샷 2024-05-29 143016" src="https://github.com/hyowon04/smart-device-/assets/127283756/27b788a9-354e-428b-9d21-461667ccd01b">
+<img width="664" alt="스크린샷 2024-05-29 143041" src="https://github.com/hyowon04/smart-device-/assets/127283756/ed9a0eb3-2368-413f-8532-ae99d9cb3bf1">
+<img width="568" alt="스크린샷 2024-05-29 143054" src="https://github.com/hyowon04/smart-device-/assets/127283756/6ef8fa26-3917-4d9d-944f-de45141ad4a2">
+<img width="533" alt="스크린샷 2024-05-29 143104" src="https://github.com/hyowon04/smart-device-/assets/127283756/17d298e6-4e52-4e38-b721-db6c18efba04">
+<img width="502" alt="스크린샷 2024-05-29 143117" src="https://github.com/hyowon04/smart-device-/assets/127283756/f9201469-4ebe-42c7-a0b9-0886bae318f4">
+<img width="274" alt="스크린샷 2024-05-29 143126" src="https://github.com/hyowon04/smart-device-/assets/127283756/e5e9e326-8835-4ed8-ae55-1aa900851a2a">
+
+## 실행경과(2):
+
+
