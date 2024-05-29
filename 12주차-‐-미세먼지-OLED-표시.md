@@ -62,7 +62,7 @@
 
 ## 실행결과(1):
 
-
+![KakaoTalk_20240529_144032604](https://github.com/hyowon04/smart-device-/assets/127283756/0e3377d8-e9eb-4edf-9b23-3b020b7b2ef0)
 
 ## 프로젝트 코드 2
 
